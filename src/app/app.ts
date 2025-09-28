@@ -7,7 +7,7 @@ import {RouterModule} from '@angular/router';
   imports: [Home, RouterModule],
   template: `
     <main>
-      <a [routerLink]="['/']">a
+      <a [routerLink]="['/']">
         <header class="brand-name">
           <img calss="brand-logo" src="/assets/logo.svg" alt="logo" aria-hidden="true" />
         </header>
